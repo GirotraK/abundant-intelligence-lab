@@ -72,4 +72,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://abundant-intelligence-lab.vercel.app/sitemap.xml
+Sitemap: https://abundant.tech.cornell.edu/sitemap.xml

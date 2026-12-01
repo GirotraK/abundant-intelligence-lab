@@ -6,9 +6,9 @@ The lab is part of Cornell Tech (Cornell University) in New York City and is led
 
 ## Pages
 
-- [Lab overview (Markdown)](https://abundant-intelligence-lab.vercel.app/index.md): mission, founder, PhD students, faculty affiliates, research projects, alumni and selected work
-- [Full content for LLMs](https://abundant-intelligence-lab.vercel.app/llms-full.txt): the same content in one file
-- [Website](https://abundant-intelligence-lab.vercel.app/): the HTML page, with schema.org JSON-LD
+- [Lab overview (Markdown)](https://abundant.tech.cornell.edu/index.md): mission, founder, PhD students, faculty affiliates, research projects, alumni and selected work
+- [Full content for LLMs](https://abundant.tech.cornell.edu/llms-full.txt): the same content in one file
+- [Website](https://abundant.tech.cornell.edu/): the HTML page, with schema.org JSON-LD
 
 ## People
 
@@ -27,4 +27,4 @@ The lab is part of Cornell Tech (Cornell University) in New York City and is led
 
 ## Optional
 
-- [Sitemap](https://abundant-intelligence-lab.vercel.app/sitemap.xml)
+- [Sitemap](https://abundant.tech.cornell.edu/sitemap.xml)
