@@ -72,4 +72,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://abundant.tech.cornell.edu/sitemap.xml
+Sitemap: https://ai.tech.cornell.edu/sitemap.xml

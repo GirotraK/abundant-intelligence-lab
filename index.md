@@ -63,4 +63,4 @@ Profiles: <https://tech.cornell.edu/people/karan-girotra/>, <https://business.co
 
 ---
 
-Website: <https://abundant.tech.cornell.edu/>
+Website: <https://ai.tech.cornell.edu/>
